@@ -46,8 +46,7 @@ Gegeben ist der Datensatz eines Lieferdienstes (Bestellungen, Kunden, Restaurant
 
 ## 🗂️ Daten
 
-Vollständige Beschreibung aller Spalten: 👉 [`docs/data_dictionary_de.md`](docs/data_dictionary_de.md) (auch auf Ukrainisch: [`docs/data_dictionary.md`](docs/data_dictionary.md))
-
+Vollständige Beschreibung aller Spalten: 👉 [`docs/data_dictionary.md`](docs/data_dictionary.md) 
 ### Tabellen
 
 | Tabelle | Inhalt | Zeilen |
@@ -78,7 +77,7 @@ Vollständige Beschreibung aller Spalten: 👉 [`docs/data_dictionary_de.md`](do
 
 ## ❓ Schlüsselfragen und Antworten
 
-Alle Abfragen: [`sql/03_key_questions.sql`](sql/03_key_questions.sql)
+Alle Abfragen: [`sql/03_key_questions.sql`](sql/q3_key_questions.sql)
 
 | # | Frage | Antwort |
 |:-:|---|---|
