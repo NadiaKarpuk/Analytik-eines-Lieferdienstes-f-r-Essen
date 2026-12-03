@@ -157,7 +157,7 @@ final-project/
 
 | | |
 |---|---|
-| 📈 Dashboards (Tableau Public) | (https://public.tableau.com:9443/views/AnalytikdesEssenslieferdienstes_/DeliveryPerformance?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link) |
+| 📈 Dashboards (Tableau Public) | [Delivery Performance](https://public.tableau.com/views/AnalytikdesEssenslieferdienstes_/DeliveryPerformance) |
 | 🎤 Präsentation | [`presentation/index.html`](https://canva.link/n4x4mpfestcwb8t) |
 | 📘 Datenwörterbuch | [`docs/data_dictionary_de.md`](docs/data_dictionary.md) |
 
